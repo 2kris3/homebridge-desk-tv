@@ -1,0 +1,22 @@
+{
+  "platform": "DeskTV",
+  "name": "Desk",
+  "clientName": "Desk",
+  "subnet": "192.168.40.0/23",
+  "broadcast": "192.168.41.255",
+  "monitors": [
+    { "id": "left",  "ip": "192.168.40.161", "mac": "A0:D0:5B:48:C7:44", "model": "LS32BM801UNXGO" },
+    { "id": "right", "ip": "192.168.40.54",  "mac": "54:44:A3:40:82:8C", "model": "LS32BM80BUNXGO" }
+  ],
+  "inputs": [
+    { "name": "Work", "actions": {
+        "left":  ["KEY_SOURCE", "KEY_LEFT*4", "KEY_RIGHT*4", "KEY_ENTER"],
+        "right": ["KEY_SOURCE", "KEY_LEFT*4", "KEY_RIGHT*3", "KEY_ENTER"] } },
+    { "name": "Game", "actions": {
+        "left":  ["KEY_SOURCE", "KEY_LEFT*4", "KEY_RIGHT*3", "KEY_ENTER"],
+        "right": "off" } },
+    { "name": "Both", "actions": {
+        "left":  ["KEY_SOURCE", "KEY_LEFT*4", "KEY_RIGHT*3", "KEY_ENTER"],
+        "right": ["KEY_SOURCE", "KEY_LEFT*4", "KEY_RIGHT*3", "KEY_ENTER"] } }
+  ]
+}

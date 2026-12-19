@@ -1,0 +1,5 @@
+node_modules/
+desk-tv-state.json
+*.backup*.json
+config.json
+auth.json
